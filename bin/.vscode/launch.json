@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "CuentaArchivo",
+            "request": "launch",
+            "mainClass": "CuentaArchivo",
+            "projectName": "programming-2-notes"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "recover.Calculadora.Main",
+            "projectName": "programming-2-notes"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "main",
+            "projectName": "programming-2-notes"
+        },
+        {
+            "type": "java",
+            "name": "numbers",
+            "request": "launch",
+            "mainClass": "numbers",
+            "projectName": "programming-2-notes"
+        },
+        {
+            "type": "java",
             "name": "Main",
             "request": "launch",
             "mainClass": "Programas.practices.instrumentsdev.Main",

@@ -1,0 +1,70 @@
+[32mecj[0m/kali-rolling,kali-rolling 3.35.0+eclipse4.29-2 all
+  Eclipse Compiler for Java (command line tool)
+
+[32mgradle-apt-plugin[0m/kali-rolling,kali-rolling 0.10-1.1 all
+  Gradle plugin to use Java annotation processors
+
+[32mgroovy[0m/kali-rolling,kali-rolling 2.4.21-10 all
+  Agile dynamic language for the Java Virtual Machine
+
+[32mgroovy-doc[0m/kali-rolling,kali-rolling 2.4.21-10 all
+  Agile dynamic language for the Java Virtual Machine (documentation)
+
+[32mjavacc[0m/kali-rolling,kali-rolling,now 7.0.13-1 all [instalado]
+  Parser generator for use with Java
+
+[32mjavacc-doc[0m/kali-rolling,kali-rolling 7.0.13-1 all
+  Documentation for the JavaCC Parser Generator
+
+[32mjavacc4[0m/kali-rolling,kali-rolling 4.0-3 all
+  Parser generator for use with Java
+
+[32mjavacc4-doc[0m/kali-rolling,kali-rolling 4.0-3 all
+  Documentation for the JavaCC Parser Generator
+
+[32mjavacc5[0m/kali-rolling,kali-rolling 5.0-11 all
+  Parser generator for use with Java
+
+[32mjavacc5-doc[0m/kali-rolling,kali-rolling 5.0-11 all
+  Documentation for the JavaCC Parser Generator
+
+[32mjtb[0m/kali-rolling,kali-rolling 1.4.12-3 all
+  syntax tree builder and visitors generator for JavaCC
+
+[32mlibbytecode-java[0m/kali-rolling,kali-rolling 0.92.svn.20090106-3 all
+  Java bytecode manipulation library
+
+[32mlibjavacc-maven-plugin-java[0m/kali-rolling,kali-rolling 2.6-6 all
+  maven plugin which uses JavaCC to process JavaCC grammar files
+
+[32mlibjoptsimple-java[0m/kali-rolling,kali-rolling 5.0.4-7 all
+  Command line parsing java library
+
+[32mliblombok-ast-java[0m/kali-rolling,kali-rolling 0.2+ds-7 all
+  Robust parser + AST for the Java language
+
+[32mlibmaven-compiler-plugin-java[0m/kali-rolling,kali-rolling 3.13.0-1 all
+  Maven Compiler plugin
+
+[32mlibminlog-java[0m/kali-rolling,kali-rolling 1.3.1-1 all
+  minimal Java logging library
+
+[32mlibnb-javaparser-java[0m/kali-rolling,kali-rolling 9+2018-2 all
+  Parser for the Java language which is good for use in tools
+
+[32mlibplexus-compiler-java[0m/kali-rolling,kali-rolling 2.13.0-1 all
+  Plexus compiler system
+
+[32mlibrelaxngcc-java[0m/kali-rolling,kali-rolling 1.12-2 all
+  RELAX NG Compiler Compiler
+
+[32mlibrelaxngcc-java-doc[0m/kali-rolling,kali-rolling 1.12-2 all
+  RELAX NG Compiler Compiler -- documentation
+
+[32mmmake[0m/kali-rolling,kali-rolling 2.3-10 all
+  Makefile generator for Java programs
+
+[32mnode-foreground-child[0m/kali-rolling,kali-rolling 3.1.1-2 all
+  helper running a child process as a foreground process
+
+[1mNotice: [0mOmitiendo el fichero «docker.list.old» del directorio «/etc/apt/sources.list.d/», ya que tiene una extensión de nombre de fichero no válida[0m
